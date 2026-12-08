@@ -23,3 +23,5 @@ Open `index.html` in a browser. All activities work without internet (external Q
 - Mobile-friendly layout and printable spreads.
 
 To update the zine, edit `index.html` and commit the changes to the publishing branch.
+
+
